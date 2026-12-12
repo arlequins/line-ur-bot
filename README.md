@@ -2,6 +2,14 @@
 
 > A personal LINE bot that watches selected [UR rental housing](https://www.ur-net.go.jp/chintai/) properties, notifies you when a matching vacancy appears, and can alert you to Firebase billing activity.
 
+### 東京での部屋探しを、LINEの通知に
+
+希望する団地を登録しておくと、東京・神奈川・千葉の空室をLINEで確認できます。同じ部屋の通知が繰り返されないように履歴を保存し、家賃の比較は必要なときだけ実行します。
+
+**한국어** · 수도권 UR 임대주택의 공실을 확인하고 LINE으로 알립니다. 정기 조회와 사용자가 요청한 가격 검색을 나눠 실행합니다.
+
+[空室判定と家賃の処理](functions/src/application/rentals/monitor-rentals.ts) · [費用通知](functions/src/application/billing/notify-billing-cost.ts) · [日本語の開発実績](https://arlequins.github.io/beat/ja/) · [한국어 포트폴리오](https://arlequins.github.io/beat/ko/)
+
 ## What it does
 
 - Watches a curated rental wishlist across Tokyo, Kanagawa, and Chiba.
